@@ -1,0 +1,1 @@
+Since Soulite is still in pre-alpha, you will need to compile some tools before running Soulite code. Ensure that Rust is installed and clone this repository. Execute a command like `cargo run` for further instructions.
