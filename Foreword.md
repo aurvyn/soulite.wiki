@@ -61,7 +61,7 @@ As a person whose first programming language was Python, languages with the [off
 To me, code written in those languages often look simpler and more approachable.
 
 However, simply looking like Python isn't enough.
-Keywords should be eliminated altogether to reduce visual noise further, while also enabling other benefits.
+English keywords should be eliminated altogether to reduce visual noise further, while also enabling other benefits.
 Remember those frustrating moments when you wanted to name your variables `type` or `var` in other languages but couldn't because they're reserved keywords?
 Well, rest assured that this wouldn't be a problem!
 
