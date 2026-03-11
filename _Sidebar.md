@@ -1,9 +1,9 @@
 # Guide to Soulite
 
-[[Home]]
+### [[Home]]
 
-[[Foreword]]
+### [[Foreword]]
 
-[[Hello, World!]]
+### [[Installation]]
 
-[[Installation]]
+### [[Hello, World!]]
