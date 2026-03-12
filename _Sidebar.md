@@ -17,5 +17,5 @@
 
 <ul>
 
-### 2.1. [[Variables, Mutability, and Constants]]
+### 2.1. [[Variables]]
 </ul>
