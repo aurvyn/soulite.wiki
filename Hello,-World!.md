@@ -8,10 +8,11 @@ In the `hello.sl` file, write the following:
 ```
 +std:cout
 
-main | [String]
-args:
+main args: [String]
 	cout <| "Hello, world!"
 ```
+> [!WARNING]
+> For indentation, please use tabs instead of spaces! Soulite does not use spaces for indents.
 
 Then, run the following commands in the terminal:
 ```
@@ -33,21 +34,12 @@ The symbol `+` can be used as a prefix to identifiers to indicate that you wante
 
 The signature of the `main` function is as follows:
 ```
-main | [String]
+main args: [String]
 ```
-Like most compiled programming languages, `main` is a special function that always runs first. It has one required parameter with type `[String]`, which means a list of strings. This input value comes from command line arguments. For example, if no arguments were given, the list would be empty.
+Like most compiled programming languages, `main` is a special function that always runs first. It has one required parameter with type `[String]`, which means a list of strings. This input value comes from command line arguments. For example, if no arguments were given, `args` would be an empty list.
 
 > [!NOTE]
 > The type `[String]` may look similar to `String[n]`, and so you might be tempted to type it that way. Even though they are both valid types, they don't mean the same thing. `[String]` represents a <u>list</u> of strings, which is dynamically allocated. `String[n]` represents an <u>array</u> of `n` strings, which is statically allocated.
-
-The name of the parameter is defined on the following line:
-```
-args:
-```
-In cases where pattern matching on parameters would be useful, we could take advantage of many features that this syntax may provide. Since we're not pattern matching here, we just need to declare a name for our parameter. This will be explained in detail later.
-
-> [!WARNING]
-> The pattern matching feature on parameters is currently projected to be removed after the pre-alpha stage, in favor of separating the syntax of functions and pattern matching. Until this feature has been overhauled, this page will stay as-is.
 
 Finally, the body of the `main` function:
 ```
