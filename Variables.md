@@ -19,7 +19,7 @@ initialTime: N32 = 60
 currentTime; Z32 = initialTime
 ```
 Here's a table for quick reference:
-<br>|Evaluation Time|Mutable?
+Syntax|Evaluation Time|Mutable?
 -|-|-
 `<CONST_NAME> :=`|Compile-Time|No
 `<varName> :=`|Run-Time|No
